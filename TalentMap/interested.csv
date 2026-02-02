@@ -1,0 +1,10 @@
+Interest,Career_Paths,Core_Skills,Tools_Resources,Recommended_Courses,Learning_Duration_Months,Difficulty_Level,Capstone_Project
+Programming,Software Developer Backend Developer,Python Java OOP Data Structures Algorithms,VS Code Git GitHub,"CS50 Harvard, Python for Everybody",8,Medium,Build a full-stack application
+AI,AI Engineer Machine Learning Engineer,Python Statistics Linear Algebra ML DL,TensorFlow PyTorch Scikit-learn,"Andrew Ng ML, Deep Learning Specialization",12,Hard,AI-based recommendation system
+Business,Business Analyst Product Manager,Market Analysis Strategy Communication,Excel PowerBI SQL,"Google Business Analytics, Wharton Business",6,Medium,Business growth strategy report
+Languages,Translator Language Instructor,Grammar Writing Speaking Listening,Duolingo Anki Language Exchange,"Coursera Language Courses, British Council",5,Easy,Create bilingual content platform
+Arts & Design,Graphic Designer UI UX Designer,Creativity Color Theory Typography,Figma Adobe Photoshop Illustrator,"Google UX, Adobe Design",7,Medium,Design a mobile app interface
+Social Sciences,Social Researcher Policy Analyst,Research Methods Critical Thinking Writing,SPSS Excel R,"Social Science Methods, Research Design",9,Medium,Social behavior research study
+Environmental Science,Environmental Analyst Sustainability Specialist,Ecology Data Analysis Climate Studies,Python GIS Excel,"Environmental Science Coursera, Climate Change",10,Hard,Climate impact analysis project
+Law,Legal Researcher Legal Consultant,Legal Writing Analysis Ethics,LexisNexis Westlaw,"Introduction to Law, Legal Research",8,Hard,Legal case study analysis
+Research,Academic Researcher Data Scientist,Research Design Statistics Academic Writing,LaTeX SPSS Python,"Research Methods, Statistics for Research",11,Hard,Publishable research paper

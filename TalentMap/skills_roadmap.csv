@@ -1,0 +1,9 @@
+Skill,Skill_Level,Why_Important,How_To_Improve,Daily_Exercises,Tools_Resources,Recommended_Courses,Practice_Duration_Weeks,Real_World_Project
+Problem Solving,Beginner,Essential for tackling complex tasks,Break problems into smaller parts,"Solve 1 logic problem daily","LeetCode, HackerRank","Problem Solving Techniques",6,Solve 50 coding challenges
+Problem Solving,Advanced,Improves efficiency and decision making,Practice real-world case studies,"Analyze one real problem","Codeforces, Kaggle","Advanced Algorithms",10,Build optimization system
+Logical Thinking,Beginner,Helps in structured reasoning,Practice patterns and sequences,"Solve puzzles","Brilliant.org","Logic and Critical Thinking",5,Logic-based quiz app
+Logical Thinking,Advanced,Enhances algorithm design,Study algorithms and proofs,"Trace algorithms step by step","CLRS Book","Algorithms Specialization",12,Design sorting algorithm
+Communication,Beginner,Improves teamwork and presentation,Practice explaining ideas simply,"Explain a concept aloud","Toastmasters","Effective Communication",4,Give technical presentation
+Communication,Advanced,Essential for leadership and influence,Engage in debates and mentoring,"Write daily summary","LinkedIn Learning","Business Communication",8,Lead team presentation
+Creativity,Beginner,Drives innovation and problem solving,Try new ideas daily,"Sketch or brainstorm","Miro, Canva","Creative Thinking",4,Design creative poster
+Creativity,Advanced,Improves product and design quality,Apply design thinking,"Create one new idea","Figma, Adobe XD","Design Thinking",9,Design product prototype

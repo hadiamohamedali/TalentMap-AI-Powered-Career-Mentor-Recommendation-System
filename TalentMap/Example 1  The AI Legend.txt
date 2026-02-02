@@ -1,0 +1,23 @@
+1- Scores
+Math : 100
+Physics : 95
+Biology : 40
+English : 85
+Computer : 100
+
+2- Interests
+Programming : 10
+AI : 10
+Business : 2
+Languages : 2
+Arts : 1
+Social : 2
+Env : 1
+Law : 1
+Research : 10
+
+3- Skills:
+Problem Solving : 10
+Logical Thinking : 10
+Communication : 6
+Creativity : 5
